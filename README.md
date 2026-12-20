@@ -7,7 +7,7 @@ Cyprus International University
 
 | Name | Student no. | Part of the project |
 |---|---|---|
-| Pamphile Kasongo Musonda | 22328426 | ER diagram and relational model |
+| Pamphile Kasongo Musonda | 22328428 | ER diagram and relational model |
 | Hephzibah Pelumi Adedeji | 22605775 | DDL and database setup |
 | Both of us | - | Sample data, SQL queries, report |
 
