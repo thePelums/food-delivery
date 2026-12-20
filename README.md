@@ -43,10 +43,10 @@ food-delivery/
 │   ├── 02_data.sql            sample data (INSERT)
 │   ├── 03_dml_examples.sql    INSERT ... SELECT, UPDATE, DELETE and ALTER TABLE examples
 │   └── 04_queries.sql         the 20 queries
-├── docs/
+├── screenshots/ 
 │   ├── er_diagram.png         ER diagram (er_diagram.svg is the same in vector format)
 │   ├── relational_model.md    relational model, constraints, normalization
-│   └── screenshots/           q01.png ... q20.png, the result of every query
+│   └── q01.png ... q20.png, the result of every query
 ├── report/
 │   └── food_delivery_report.docx   the project report
 └── archive/
