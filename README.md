@@ -17,7 +17,7 @@ This is the database of an online food delivery service. Customers order food fr
 
 ## ER diagram
 
-![ER diagram](docs/er_diagram.png)
+![ER diagram](/screenshots/er_diagram.png)
 
 The diagram is drawn in Chen notation like in our lectures. A customer places many orders, a restaurant receives many orders, a courier delivers many orders (an order has no courier until one is assigned), and a restaurant offers many menu items. Orders and menu items have a many-to-many relationship (`contains`) with the attributes quantity and unit price, which became the table `order_details`. The relational model with all keys and constraints is in [docs/relational_model.md](docs/relational_model.md).
 
