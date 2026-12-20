@@ -78,26 +78,26 @@ The queries use joins (inner, left, self), subqueries (scalar, correlated, `IN`,
 
 | Query | What it shows | Result |
 |---|---|---|
-| Q1 | Lists all customers alphabetically by name | docs/screenshots/q01.png |
-| Q2 | Lists menu items from the highest price to the lowest | docs/screenshots/q02.png |
-| Q3 | Shows each menu item with its restaurant name | docs/screenshots/q03.png |
-| Q4 | Shows each order with the customer, restaurant, and courier details | docs/screenshots/q04.png |
-| Q5 | Shows each ordered item with the order, customer, and restaurant | docs/screenshots/q05.png |
-| Q6 | Calculates the total spending of each customer | docs/screenshots/q06.png |
-| Q7 | Counts the menu items in each restaurant | docs/screenshots/q07.png |
-| Q8 | Shows restaurants with more than two menu items | docs/screenshots/q08.png |
-| Q9 | Calculates the average item price for each category | docs/screenshots/q09.png |
-| Q10 | Finds items ordered more often than the average order quantity | docs/screenshots/q10.png |
-| Q11 | Finds customers who have never placed an order | docs/screenshots/q11.png |
-| Q12 | Finds couriers who delivered an order from a "turkish" restaurant | docs/screenshots/q12.png |
-| Q13 | Calculates each order's total bill (items plus delivery fee) | docs/screenshots/q13.png |
-| Q14 | Compares each courier's salary with the average courier salary | docs/screenshots/q14.png |
-| Q15 | Shows the best-selling item in each restaurant based on total quantity sold | docs/screenshots/q15.png |
-| Q16 | delivery time of the delivered orders | docs/screenshots/q16.png |
-| Q17 | customers who ordered from a restaurant with a rating above 4.5 | docs/screenshots/q17.png |
-| Q18 | one list with all the people of the system | docs/screenshots/q18.png |
-| Q19 | customer phone numbers with character functions | docs/screenshots/q19.png |
-| Q20 | customers who made more than one order | docs/screenshots/q20.png |
+| Q1 | Lists all customers alphabetically by name | screenshots/q01.png |
+| Q2 | Lists menu items from the highest price to the lowest screenshots/q02.png |
+| Q3 | Shows each menu item with its restaurant name | screenshots/q03.png |
+| Q4 | Shows each order with the customer, restaurant, and courier details | screenshots/q04.png |
+| Q5 | Shows each ordered item with the order, customer, and restaurant | screenshots/q05.png |
+| Q6 | Calculates the total spending of each customer | screenshots/q06.png |
+| Q7 | Counts the menu items in each restaurant | screenshots/q07.png |
+| Q8 | Shows restaurants with more than two menu items | screenshots/q08.png |
+| Q9 | Calculates the average item price for each category | screenshots/q09.png |
+| Q10 | Finds items ordered more often than the average order quantity | screenshots/q10.png |
+| Q11 | Finds customers who have never placed an order | screenshots/q11.png |
+| Q12 | Finds couriers who delivered an order from a "turkish" restaurant | screenshots/q12.png |
+| Q13 | Calculates each order's total bill (items plus delivery fee) | screenshots/q13.png |
+| Q14 | Compares each courier's salary with the average courier salary | screenshots/q14.png |
+| Q15 | Shows the best-selling item in each restaurant based on total quantity sold | screenshots/q15.png |
+| Q16 | delivery time of the delivered orders | screenshots/q16.png |
+| Q17 | customers who ordered from a restaurant with a rating above 4.5 | screenshots/q17.png |
+| Q18 | one list with all the people of the system | screenshots/q18.png |
+| Q19 | customer phone numbers with character functions | screenshots/q19.png |
+| Q20 | customers who made more than one order | screenshots/q20.png |
 
 Queries 6 and 15 are corrected versions of our first queries (see the comments in `04_queries.sql`). Queries 16 to 20 were added later.
 
